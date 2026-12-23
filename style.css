@@ -4,13 +4,13 @@ body{max-width:1040px;padding:0 40px;margin:auto;background:#fff;color:#000;font
 header,footer,nav,.contacts,.contacts a,.links,h2{display:flex;align-items:center}
 header,footer{justify-content:space-between;height:84px;font-size:15px}
 header{justify-content:center;border-bottom:1px solid #dedfdc}
-nav{width:100%;justify-content:space-between;gap:10px}
+nav{width:min(100%,700px);justify-content:space-between;gap:10px}
 nav a{white-space:nowrap}
-@media(max-width:930px){
+@media(max-width:700px){
 header{height:auto;padding:14px 0}
-nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;font-size:14px;gap:10px}
+nav{display:grid;grid-template-columns:1fr 1fr 1.35fr;text-align:center;font-size:14px;gap:10px}
 }
-@media(max-width:550px){
+@media(max-width:370px){
 nav{grid-template-columns:repeat(2,1fr);font-size:clamp(13px,3.7vw,14px)}
 .gallery-head h2{gap:0;font-size:clamp(20px,5.7vw,24px)}
 .gallery-head h2:after{display:none}
