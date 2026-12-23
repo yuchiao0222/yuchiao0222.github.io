@@ -1,21 +1,23 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:26px}
-body{max-width:1040px;padding:0 40px;margin:auto;background:#fcfbf8;color:#1c3042;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+body{max-width:1040px;padding:0 40px;margin:auto;background:#fff;color:#000;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 header,footer,nav,.brand,.contacts,.contacts a,.links,h2{display:flex;align-items:center}
 header,footer{justify-content:space-between;height:84px;font-size:15px}
 header{border-bottom:1px solid #dedfdc}
 nav{gap:32px}
 .brand{gap:9px;font:bold 21px Georgia,serif;letter-spacing:1px}
-a{color:inherit;text-decoration:none}
-a:hover,p a,.links a{color:#b74414}
-p a:hover,.links a:hover{text-decoration:underline}
-#about{display:grid;grid-template-columns:57% 41%;justify-content:space-between;align-items:center;padding:60px 0 65px;font-size:18px}
+a{color:#064cc4;text-decoration:none}
+a:hover{color:#003185;text-decoration:underline}
+#about p a{font-weight:700}
+#about{display:grid;grid-template-columns:60% 33%;justify-content:space-between;align-items:center;padding:60px 0 65px;font-size:18px}
 img{width:100%;display:block}
-h1,h2{font:normal 62px/1.12 Georgia,serif;margin:0;letter-spacing:-2.3px}
+.portrait{width:90%;justify-self:center;overflow:hidden;aspect-ratio:4/5;border-radius:12px}
+.portrait img{height:100%;object-fit:cover;transform:scale(1.45);transform-origin:7% 33%}
+h1,h2{font:bold 58px/1.12 Georgia,serif;margin:0;letter-spacing:-2.3px}
 h2{font-size:34px;gap:20px;letter-spacing:-.8px;margin-bottom:27px}
 h2:after{content:"";height:1px;background:#d8dbd9;flex:1}
-p{margin:16px 0;color:#405060}
-strong,b{color:#1c3042;font-weight:600}
+p{margin:16px 0}
+strong,b{color:#000;font-weight:700}
 .contacts{gap:24px;margin-top:25px;font-size:16px;font-weight:550}
 .contacts a{gap:7px}
 .contacts svg{fill:none;stroke:currentColor;stroke-width:1.7;width:19px;stroke-linejoin:round;stroke-linecap:round}
@@ -23,19 +25,18 @@ section{padding-bottom:58px}
 article{display:grid;grid-template-columns:21% 1fr;gap:28px}
 article+article{margin-top:25px}
 article img{border-radius:7px;margin-top:4px}
-h3{font-size:20px;line-height:1.38;margin:0;font-weight:600;letter-spacing:-.3px}
+h3{font-size:20px;line-height:1.38;margin:0;font-weight:700;letter-spacing:-.3px}
 article p{margin:8px 0 0}
 .paper p{font-size:15px}
 .links{gap:20px;margin-top:9px;font-size:14px;font-weight:550}
-.links strong{background:#fae8dc;padding:2px 8px;border-radius:4px;color:#a53c13}
-time,small{font-size:14px;color:#596b77}
+time,small{font-size:14px}
 time{padding-top:2px;font-variant-numeric:tabular-nums}
 #awards article+article{margin-top:14px}
 footer{border-top:1px solid #dedfdc}
 @media(max-width:800px){
 body{padding:0 22px}
 #about{display:block;padding:36px 0 42px;font-size:16px}
-#about img{width:245px;margin:22px auto 0}
+.portrait{width:235px;margin:22px auto 0}
 h1{font-size:clamp(36px,10vw,52px);letter-spacing:-1.4px}
 h2{font-size:29px;margin-bottom:18px}
 h3{font-size:18px}
