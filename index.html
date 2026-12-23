@@ -3,15 +3,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yu-Chiao Huang | Robotics at Tsinghua University</title>
-<meta name="description" content="Yu-Chiao Huang, undergraduate researcher at Tsinghua University working on <strong>robot manipulation</strong>, navigation and path planning.">
-<link rel="stylesheet" href="style.css?v=3">
+<meta name="description" content="Yu-Chiao Huang, undergraduate researcher at Tsinghua University working on robot manipulation, navigation and path planning.">
+<link rel="stylesheet" href="style.css?v=4">
 <header>
 <nav><a href="#about">About</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#awards">Awards</a><a href="#outreach">Outreach</a></nav></header>
 <main>
 <section id="about">
 <div><h1>Yu-Chiao Huang</h1>
 <p>I’m an undergraduate in the <strong>Department of Automation</strong> at <strong>Tsinghua University</strong>. I previously studied physics at Tsinghua.</p>
-<p>I work on <strong>robot manipulation</strong> in <a href="https://www.mengdixu.me/">Prof. Mengdi Xu’s group</a> at IIIS. I also lead the <strong>RoboCup@Home navigation team</strong> at the Tsinghua Future Robot Club (FuRoC).</p>
+<p>I work on <strong>robot manipulation</strong> in <a href="https://www.mengdixu.me/">Prof. Mengdi Xu’s group</a> at IIIS. I’m the <strong>Navigation Team Lead for Tinker</strong>, the RoboCup@Home team of the Tsinghua Future Robot Club (FuRoC).</p>
 <div class="contacts">
 <a href="mailto:yuchiao0222@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
 <a href="https://github.com/yuchiao0222"><svg viewBox="0 0 24 24"><path d="M9 22v-4c-4 1-4-2-6-2m12 6v-4q0-1-.8-2C21 15 22 9 19 6q.5-2 0-4l-4 2q-3-1-6 0L5 2q-.5 2 0 4c-3 3-2 9 4.8 10Q9 17 9 18"/></svg>GitHub</a>
@@ -26,14 +26,14 @@
 <section id="projects"><h2>Selected Projects</h2>
 <article><img src="images/tinker.jpg" alt="Working with the Tinker service robot at RoboCup">
 <div><h3>Tinker — 3D and Semantic Navigation</h3>
-<small>Navigation Team Lead · Tsinghua Future Robot Club</small><time>Dec 2026 – Present</time>
-<p>I lead navigation for our RoboCup@Home robot. We combine 3D LiDAR scans at different heights to map obstacles in ROS 2 Nav2. We’re also connecting natural language commands to named regions on an RTAB-Map 3D map.</p></div></article>
-<article><img src="images/iarc.jpg" alt="Setting up drones for outdoor testing">
-<div><h3>IARC — Mission 10</h3><small>Algorithm</small><time>Dec 2025 – Present</time>
-<p>Our team uses a group of drones to scout a path through a simulated minefield and guide a person across it. I built a ROS 2 service that generates routes from occupancy grids and ranks them by mission score. I also helped set up the drones and ran repeated field tests with the team.</p></div></article>
+<small>Navigation Team Lead · Tinker, FuRoC</small><time>Dec 2026 – Present</time>
+<p>I lead development of Tinker’s ROS 2 Nav2 navigation stack. We fuse 3D LiDAR measurements across height bands and use a Spatio-Temporal Voxel Layer to track obstacles in the local costmap. We’re integrating language-based goal selection with RTAB-Map RGB-D SLAM so the robot can navigate to named regions of a 3D map.</p></div></article>
+<article><div class="flight-photo"><img src="images/iarc.jpg" alt="Setting up drones for outdoor testing"></div>
+<div><h3>IARC — Mission 10</h3><small>Algorithm</small><time>May 2025 – August 2026</time>
+<p>Our goal was to guide a person through a simulated minefield using a team of drones. I developed a ROS 2 Humble service in Python that generated candidate routes from occupancy grids and ranked them by mission score. I also prepared the drones for flight and conducted repeated field tests with the team.</p></div></article>
 <article><img src="images/formula.jpg" alt="Two Formula Student teammates working on the car’s electrical system">
 <div><h3>Tsinghua Formula Student Racing Team</h3><small>Electrical and Controls Engineer</small><time>May 2025 – Present</time>
-<p>I worked with teammates on the race car’s electrical and control systems, from hands-on assembly to data acquisition and telemetry. I wrote STM32 firmware to read motor temperatures, controller temperatures and battery charge over CAN, then sent the readings wirelessly to a Python logger.</p></div></article>
+<p>I helped assemble the race car’s electrical and control systems and developed its telemetry software. I wrote STM32F105 firmware in C to extract nine CAN signals covering motor temperatures, controller temperatures and battery state of charge. A Python receiver verified packet integrity over the 2.4 GHz radio link and logged the readings for analysis.</p></div></article>
 </section>
 <section id="experience"><h2>Research Experience</h2>
 <article><time>Aug 2026 – Present</time><div><h3>Undergraduate Researcher · IIIS, Tsinghua University</h3>

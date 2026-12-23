@@ -77,3 +77,6 @@ figcaption{font-weight:600;margin-top:9px}
 figure{flex-basis:78%}
 }
 @media(max-width:380px){nav{font-size:12px}body{padding:0 14px}}
+#projects .flight-photo{overflow:hidden;border-radius:7px;margin-top:4px;max-width:210px}
+#projects .flight-photo img{margin:0;transform:scale(1.44);transform-origin:54% 46%}
+@media(max-width:800px){#projects .flight-photo{margin-bottom:10px}}
