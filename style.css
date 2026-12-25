@@ -92,3 +92,6 @@ figure{flex-basis:78%}
 #projects .flight-photo{overflow:hidden;border-radius:7px;margin-top:4px;max-width:210px}
 #projects .flight-photo img{margin:0;transform:scale(1.38);transform-origin:80% 36%}
 @media(max-width:800px){#projects .flight-photo{margin-bottom:10px}}
+@media(min-width:801px) and (max-width:930px){
+  #service article{grid-template-columns:145px 1fr;gap:14px;font-size:15px}
+}
