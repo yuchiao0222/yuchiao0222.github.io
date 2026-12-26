@@ -78,7 +78,7 @@ button:hover:enabled{background:#edf3f8}
 figure{margin:0;flex:0 0 39%;scroll-snap-align:start}
 figure img{aspect-ratio:1;object-fit:cover;border-radius:9px}
 figure:first-child img{object-position:50% 72%}
-figure:last-child img{object-position:50% 91%}
+.piano img{object-position:50% 91%}
 figcaption{font-weight:600;margin-top:9px}
 @media(prefers-reduced-motion:no-preference){#interests{scroll-behavior:smooth}}
 @media(max-width:800px){
@@ -95,3 +95,5 @@ figure{flex-basis:78%}
 @media(min-width:801px) and (max-width:930px){
   #service article{grid-template-columns:145px 1fr;gap:14px;font-size:15px}
 }
+.cello{overflow:hidden;border-radius:9px}
+.cello img{object-position:50% 88%;transform:scale(1.13);transform-origin:76% 32%}
